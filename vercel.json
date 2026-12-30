@@ -1,5 +1,22 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/specialties",
+      "destination": "/doctors",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(admin|me)/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
+      "source": "/(login|register|appointments|demo-accounts)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/:path*",
