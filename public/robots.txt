@@ -1,0 +1,6 @@
+# Không chặn /api: Google cần gọi API để thấy danh sách bác sĩ khi chạy JavaScript.
+# Trang riêng tư dùng noindex (vercel.json) thay vì Disallow, vì Google phải đọc được trang mới thấy noindex.
+User-agent: *
+Allow: /
+
+Sitemap: https://datlichkhambenh.vercel.app/sitemap.xml

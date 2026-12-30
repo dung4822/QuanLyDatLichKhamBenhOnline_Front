@@ -1,6 +1,6 @@
 import { ArrowLeft, CalendarCheck2, Clock3, ShieldCheck } from 'lucide-react'
 import Brand from '../../../components/layout/Brand'
-import careImage from '../../../assets/backgroundhomeheroic.png'
+import careImage from '../../../assets/backgroundhomeheroic.webp'
 
 const benefits = [
   { icon: CalendarCheck2, text: 'Đặt lịch với bác sĩ bạn chọn, xác nhận ngay' },

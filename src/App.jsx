@@ -20,6 +20,7 @@ import AccountLayout from './features/auth/components/AccountLayout'
 import { useAuth } from './features/auth/useAuth'
 import { canVisit, defaultDestination, loginDestination } from './features/auth/permissions'
 import { handleInternalLink, navigate, useLocationPath } from './lib/navigation'
+import { applySeo } from './lib/seo'
 import { checkSessionExpiry } from './lib/session'
 import { restoreSession } from './features/auth/api'
 import PublicLayout from './features/auth/components/PublicLayout'
@@ -84,8 +85,8 @@ function App() {
     }
   }, [])
   useEffect(() => {
-    document.title = `${title} | MediCare+`
-  }, [title])
+    applySeo(path, `${title} | MediCare+`)
+  }, [path, title])
 
   const page = renderPage()
   // Khung chat nổi trên mọi trang, trừ trang đăng nhập/đăng ký và trang trợ lý toàn màn hình.

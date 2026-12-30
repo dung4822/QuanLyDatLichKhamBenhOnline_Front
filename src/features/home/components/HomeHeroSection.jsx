@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { ArrowRight, Check, Search } from 'lucide-react'
-import heroImage from '../../../assets/backgroundhomeheroic.png'
+import heroImage from '../../../assets/backgroundhomeheroic.webp'
 import { useAuth } from '../../auth/useAuth'
 import { defaultDestination } from '../../auth/permissions'
 import { navigate } from '../../../lib/navigation'
